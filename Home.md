@@ -5,10 +5,7 @@ WHY CONTRIBUTE
 
 By contributing to the Testgit open source project, you will:
 
-    define the future of what the new and improved platform looks like
-    boost your existing skills and build new ones in the rapidly evolving eCommerce space
-    be ready with strong knowledge of the platform when it comes out
-    differentiate yourself as a developer with deep platform expertise
+Morbi gravida placerat nisl at lacinia. Quisque ut semper mi. Maecenas justo dolor, placerat id venenatis eget, feugiat sed mi. Sed eget turpis eget dolor maximus dignissim. Morbi non velit eget nisl aliquam imperdiet. Etiam dapibus est sed aliquam eleifend. Morbi at nisl ac felis efficitur fringilla. Vestibulum et dignissim lacus. Cras et porttitor felis, vel egestas massa. 
 
 GET STARTED
 
